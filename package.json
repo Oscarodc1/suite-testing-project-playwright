@@ -1,0 +1,17 @@
+{
+  "name": "monbleu-design-tests",
+  "version": "1.0.0",
+  "description": "Automated design tests for Monbleu",
+  "scripts": {
+    "test": "playwright test",
+    "test:design": "playwright test tests/design-tokens",
+    "test:visual": "playwright test tests/visual",
+    "test:a11y": "playwright test tests/accessibility",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.1",
+    "@axe-core/playwright": "^4.8.2",
+    "typescript": "^5.3.2"
+  }
+}

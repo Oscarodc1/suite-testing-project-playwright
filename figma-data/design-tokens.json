@@ -1,0 +1,104 @@
+{
+  "colors": {
+    "primary": {
+      "main": "#0DB276",
+      "description": "Brand/Primary/Primary-Main - Verde turquesa principal"
+    },
+    "secondary": {
+      "main": "#FFCC8F",
+      "description": "Color secundario amarillo/beige"
+    },
+    "semantic": {
+      "success": "#00C853",
+      "error": "#FF1744",
+      "warning": "#FFC107",
+      "info": "#2196F3"
+    },
+    "neutral": {
+      "black": "#000000",
+      "gray900": "#212121",
+      "gray700": "#616161",
+      "gray500": "#9E9E9E",
+      "gray300": "#E0E0E0",
+      "gray100": "#F5F5F5",
+      "white": "#FFFFFF"
+    },
+    "text": {
+      "primary": "#000000",
+      "secondary": "#616161",
+      "disabled": "#9E9E9E"
+    },
+    "background": {
+      "default": "#FFFFFF",
+      "paper": "#F5F5F5"
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "xxl": "48px",
+    "containerPadding": "100px",
+    "heroPadding": "32px",
+    "gapSmall": "12px",
+    "gapMedium": "24px",
+    "gapLarge": "48px"
+  },
+  "dimensions": {
+    "desktop": {
+      "width": "1440px",
+      "contentMaxWidth": "1340px"
+    },
+    "mobile": {
+      "width": "375px",
+      "maxWidth": "428px"
+    },
+    "components": {
+      "buttonHeight": "48px",
+      "buttonMinWidth": "120px",
+      "inputHeight": "56px",
+      "iconSize": "24px",
+      "avatarSize": "40px"
+    }
+  },
+  "typography": {
+    "fontFamily": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+    "fontSize": {
+      "xs": "12px",
+      "sm": "14px",
+      "md": "16px",
+      "lg": "18px",
+      "xl": "24px",
+      "xxl": "32px",
+      "xxxl": "48px"
+    },
+    "fontWeight": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "lineHeight": {
+      "tight": "1.2",
+      "normal": "1.5",
+      "relaxed": "1.75"
+    }
+  },
+  "borderRadius": {
+    "none": "0px",
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+    "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+    "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1)",
+    "xl": "0 20px 25px -5px rgba(0, 0, 0, 0.1)"
+  }
+}
