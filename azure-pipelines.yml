@@ -28,7 +28,7 @@ steps:
       testResultsFormat: 'JUnit'
       testResultsFiles: 'test-results/junit.xml'
       testRunTitle: 'Playwright Tests'
-          failTaskOnFailedTests: true
+      failTaskOnFailedTests: true
 
   - task: PublishPipelineArtifact@1
     condition: always()
